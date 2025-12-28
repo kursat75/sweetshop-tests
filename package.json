@@ -1,0 +1,13 @@
+{
+  "name": "se302-homework02-fresh",
+  "version": "1.0.0",
+  "description": "Sweet Shop test automation with Playwright and TypeScript",
+  "scripts": {
+    "test": "playwright test",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^22.0.0"
+  }
+}
